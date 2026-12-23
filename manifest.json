@@ -1,0 +1,8 @@
+{
+  "name": "テニス交流会 3.2",
+  "short_name": "テニス3.2",
+  "start_url": "./Gem_テニス交流_Ver3.2.html",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a"
+}
